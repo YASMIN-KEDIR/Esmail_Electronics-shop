@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+vendor/
+frontend/node_modules/
+backend/vendor/
+
+# Builds
+dist/
+frontend/dist/
+
+# Environment files
+.env
+backend/.env
+!.env.example
+!backend/.env.example
+
+# Laravel storage & cache
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/bootstrap/cache/*
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
